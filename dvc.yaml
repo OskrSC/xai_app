@@ -1,0 +1,9 @@
+stages:
+  prepare_data:
+    cmd: python scripts/prepare_data.py
+    deps:
+      - scripts/prepare_data.py
+      - params.yaml
+    outs:
+      - data/processed:
+          cache: true

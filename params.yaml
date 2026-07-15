@@ -1,0 +1,8 @@
+global:
+  random_seed: 42
+  test_size: 0.2
+
+llm:
+  default_provider: openrouter
+  default_model: meta-llama/llama-3.1-8b-instruct:free
+  cache_ttl: 86400
