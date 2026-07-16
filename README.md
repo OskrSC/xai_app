@@ -1,6 +1,6 @@
-# XAI Portfolio App
+# XAI App
 
-Aplicativo modular de portafolio de Ciencia de Datos con 8 modulos especializados.
+Aplicativo modular de Ciencia de Datos con 8 modulos especializados.
 
 ## Quick Start
 
